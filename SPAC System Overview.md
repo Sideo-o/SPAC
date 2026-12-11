@@ -22,7 +22,7 @@ SPAC is a student capstone prototype of a social-protection and aid-distribution
 | Login | Demo accounts in the page source, plus a bypass option |
 | Theme | Light and dark, follows the OS preference on first load |
 
-**Run it:** open `SPAC Capstone Prototype 3.html` in a modern browser. Sign in with a demo account, or use **Skip credentials and enter**.
+**Run it:** open `SPAC.html` in a modern browser. Sign in with a demo account, or use **Skip credentials and enter**.
 
 ---
 
